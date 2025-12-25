@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data (adjust as needed)
+data/
+raw_data/
+processed_data/
+
+# Outputs
+outputs/
+results/
+*.log
+
+# Stata / Excel (if you have)
+*.dta
+*.xlsx
